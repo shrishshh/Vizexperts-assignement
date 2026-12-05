@@ -1,0 +1,33 @@
+part,stencil,mask_px,visible_px,carrier,relief,relief_score,background,background_score,cad,cad_score,peer,peer_score,contour,contour_score,ref_ssim,changed_vs_ref,status,confidence,reason
+Side cover 2,1,0,0,False,,,,,,,,,,,,False,NOT VISIBLE,,not in this view
+Side cover-1,2,543870,543868,True,,,,,,,,,0.939,0.998,,False,PRESENT,0.998,all cues agree
+Large_washer-2,3,0,0,False,,,,,,,,,,,,False,NOT VISIBLE,,not in this view
+Large_washer-3,4,40,0,False,,,,,,,,,,,,False,NOT VISIBLE,,only edge slivers visible
+Large_washer-4,5,37,0,False,,,,,,,,,,,,False,NOT VISIBLE,,only edge slivers visible
+Large_washer-5,6,0,0,False,,,,,,,,,,,,False,NOT VISIBLE,,not in this view
+Large_washer-1,7,58,0,False,,,,,,,,,,,,False,NOT VISIBLE,,only edge slivers visible
+Small_Washer_2,8,1513,0,False,,,,,,,,,,,,False,NOT VISIBLE,,only edge slivers visible
+Small_Washer_1,9,1000,0,False,,,,,,,,,,,,False,NOT VISIBLE,,only edge slivers visible
+Nuts_M10_5,10,0,0,False,,,,,,,,,,,,False,NOT VISIBLE,,not in this view
+Nuts_M10_4,11,24,0,False,,,,,,,,,,,,False,NOT VISIBLE,,only edge slivers visible
+Nuts_M10_3,12,0,0,False,,,,,,,,,,,,False,NOT VISIBLE,,not in this view
+Nuts_M10_2,13,0,0,False,,,,,,,,,,,,False,NOT VISIBLE,,not in this view
+Nuts_M10_1,14,60,0,False,,,,,,,,,,,,False,NOT VISIBLE,,only edge slivers visible
+Bolts_M10_5,15,4292,4079,False,33.975,1.0,0.611,0.987,0.487,0.92,,,,,,False,PRESENT,0.92,all cues agree
+Bolts_M10_4,16,1746,0,False,,,,,,,,,,,,False,NOT VISIBLE,,only edge slivers visible
+Bolts_M10_3,17,787,0,False,,,,,,,,,,,,False,NOT VISIBLE,,only edge slivers visible
+Bolts_M10_2,18,0,0,False,,,,,,,,,,,,False,NOT VISIBLE,,not in this view
+Bolts_M10_1,19,4752,4714,False,36.61,1.0,0.56,0.971,0.553,0.977,,,,,,False,PRESENT,0.971,all cues agree
+Nuts_M8_6,20,0,0,False,,,,,,,,,,,,False,NOT VISIBLE,,not in this view
+Nuts_M8_5,21,66,0,False,,,,,,,,,,,,False,NOT VISIBLE,,only edge slivers visible
+Nuts_M8_4,22,122,0,False,,,,,,,,,,,,False,NOT VISIBLE,,only edge slivers visible
+Nuts_M8_3,23,129,0,False,,,,,,,,,,,,False,NOT VISIBLE,,only edge slivers visible
+Nuts_M8_2,24,2267,0,False,,,,,,,,,,,,False,NOT VISIBLE,,only edge slivers visible
+Nuts_M8_1,25,30,0,False,,,,,,,,,,,,False,NOT VISIBLE,,only edge slivers visible
+Bolts_M8_6,26,0,0,False,,,,,,,,,,,,False,NOT VISIBLE,,not in this view
+Bolts_M8_5,27,0,0,False,,,,,,,,,,,,False,NOT VISIBLE,,not in this view
+Bolts_M8_4,28,11937,11897,False,18.961,0.982,,,0.418,0.743,,,,,,False,PRESENT,0.743,all cues agree
+Bolts_M8_3,29,11617,11580,False,17.837,0.972,,,0.542,0.972,,,,,,False,PRESENT,0.972,all cues agree
+Bolts_M8_2,30,12172,12170,False,3.61,0.104,,,0.313,0.261,0.584,0.935,,,,False,ABSENT,0.896,flat surface / empty hole where a solid part should be
+Bolts_M8_1,31,12333,12331,False,5.438,0.194,,,0.24,0.075,0.574,0.923,,,,False,ABSENT,0.925,does not look like the CAD part
+Box,32,1683406,1683405,True,,,,,,,,,0.988,0.999,,False,PRESENT,0.999,all cues agree

@@ -1,0 +1,6 @@
+image,present,absent,not_visible,absent_parts,ps2_pass,ps2_review,ps2_fail,ps2_fail_parts
+TC1_BG_00,13,1,18,hex nut style 1 gradeab_iso-7_BRep_1.003 (#27),7,4,1,M8_nuts_3 (#16: size)
+TC1_TestImage1,11,3,18,large_washer_1 (#10); hex nut style 1 gradeab_iso-7_BRep_1.021 (#24); hex nut style 1 gradeab_iso-7_BRep_1.003 (#27),6,3,1,M8_nuts_3 (#16: size)
+TC1_TestImage2,13,1,18,hex nut style 1 gradeab_iso-7_BRep_1.003 (#27),7,4,1,M8_nuts_3 (#16: size)
+TC1_TestImage3,12,2,18,hex nut style 1 gradeab_iso-7_BRep_1.017 (#25); hex nut style 1 gradeab_iso-7_BRep_1.003 (#27),5,5,1,M8_nuts_3 (#16: size)
+TC2_BG_00,6,2,24,Bolts_M8_2 (#30); Bolts_M8_1 (#31),2,2,0,

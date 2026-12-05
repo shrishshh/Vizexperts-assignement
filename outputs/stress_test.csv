@@ -1,0 +1,596 @@
+test,case,variant,stencil,part,expected,got,ok
+missing,tc1,erased,6,large_washer_5,ABSENT,ABSENT,True
+bystander,tc1,erased,7,large_washer_4,PRESENT,PRESENT,True
+bystander,tc1,erased,8,large_washer_3,PRESENT,PRESENT,True
+bystander,tc1,erased,9,large_washer_2,PRESENT,PRESENT,True
+bystander,tc1,erased,10,large_washer_1,PRESENT,PRESENT,True
+bystander,tc1,erased,16,M8_nuts_3,PRESENT,PRESENT,True
+bystander,tc1,erased,22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,True
+bystander,tc1,erased,23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,True
+bystander,tc1,erased,24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,PRESENT,True
+bystander,tc1,erased,25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,True
+missing,tc1,erased,26,hex nut style 1 gradeab_iso-7_BRep_1.018,ABSENT,ABSENT,True
+bystander,tc1,erased,32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+missing,tc1,replaced by empty hole,6,large_washer_5,ABSENT,ABSENT,True
+bystander,tc1,replaced by empty hole,7,large_washer_4,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,8,large_washer_3,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,9,large_washer_2,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,10,large_washer_1,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,16,M8_nuts_3,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,True
+missing,tc1,replaced by empty hole,26,hex nut style 1 gradeab_iso-7_BRep_1.018,ABSENT,ABSENT,True
+bystander,tc1,replaced by empty hole,32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+missing,tc1,replaced by coin-like disc,6,large_washer_5,ABSENT,ABSENT,True
+bystander,tc1,replaced by coin-like disc,7,large_washer_4,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,8,large_washer_3,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,9,large_washer_2,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,10,large_washer_1,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,16,M8_nuts_3,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,True
+missing,tc1,replaced by coin-like disc,26,hex nut style 1 gradeab_iso-7_BRep_1.018,ABSENT,ABSENT,True
+bystander,tc1,replaced by coin-like disc,32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",7,large_washer_4,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",8,large_washer_3,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",9,large_washer_2,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",10,large_washer_1,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",16,M8_nuts_3,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,True
+missing,tc1,"bolt gone, washer left",26,hex nut style 1 gradeab_iso-7_BRep_1.018,ABSENT,ABSENT,True
+bystander,tc1,"bolt gone, washer left",32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+bystander,tc1,erased,6,large_washer_5,PRESENT,PRESENT,True
+missing,tc1,erased,7,large_washer_4,ABSENT,ABSENT,True
+bystander,tc1,erased,8,large_washer_3,PRESENT,PRESENT,True
+bystander,tc1,erased,9,large_washer_2,PRESENT,PRESENT,True
+bystander,tc1,erased,10,large_washer_1,PRESENT,PRESENT,True
+bystander,tc1,erased,16,M8_nuts_3,PRESENT,PRESENT,True
+bystander,tc1,erased,22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,True
+bystander,tc1,erased,23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,True
+bystander,tc1,erased,24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,PRESENT,True
+missing,tc1,erased,25,hex nut style 1 gradeab_iso-7_BRep_1.017,ABSENT,ABSENT,True
+bystander,tc1,erased,26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,True
+bystander,tc1,erased,32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,6,large_washer_5,PRESENT,PRESENT,True
+missing,tc1,replaced by empty hole,7,large_washer_4,ABSENT,ABSENT,True
+bystander,tc1,replaced by empty hole,8,large_washer_3,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,9,large_washer_2,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,10,large_washer_1,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,16,M8_nuts_3,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,PRESENT,True
+missing,tc1,replaced by empty hole,25,hex nut style 1 gradeab_iso-7_BRep_1.017,ABSENT,ABSENT,True
+bystander,tc1,replaced by empty hole,26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,6,large_washer_5,PRESENT,PRESENT,True
+missing,tc1,replaced by coin-like disc,7,large_washer_4,ABSENT,PRESENT,False
+bystander,tc1,replaced by coin-like disc,8,large_washer_3,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,9,large_washer_2,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,10,large_washer_1,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,16,M8_nuts_3,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,PRESENT,True
+missing,tc1,replaced by coin-like disc,25,hex nut style 1 gradeab_iso-7_BRep_1.017,ABSENT,ABSENT,True
+bystander,tc1,replaced by coin-like disc,26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",6,large_washer_5,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",8,large_washer_3,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",9,large_washer_2,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",10,large_washer_1,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",16,M8_nuts_3,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,PRESENT,True
+missing,tc1,"bolt gone, washer left",25,hex nut style 1 gradeab_iso-7_BRep_1.017,ABSENT,ABSENT,True
+bystander,tc1,"bolt gone, washer left",26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+bystander,tc1,erased,6,large_washer_5,PRESENT,PRESENT,True
+bystander,tc1,erased,7,large_washer_4,PRESENT,PRESENT,True
+missing,tc1,erased,8,large_washer_3,ABSENT,ABSENT,True
+bystander,tc1,erased,9,large_washer_2,PRESENT,PRESENT,True
+bystander,tc1,erased,10,large_washer_1,PRESENT,PRESENT,True
+bystander,tc1,erased,16,M8_nuts_3,PRESENT,PRESENT,True
+missing,tc1,erased,22,hex nut style 1 gradeab_iso-7_BRep_1.019,ABSENT,ABSENT,True
+bystander,tc1,erased,23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,True
+bystander,tc1,erased,24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,PRESENT,True
+bystander,tc1,erased,25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,True
+bystander,tc1,erased,26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,True
+bystander,tc1,erased,32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,6,large_washer_5,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,7,large_washer_4,PRESENT,PRESENT,True
+missing,tc1,replaced by empty hole,8,large_washer_3,ABSENT,ABSENT,True
+bystander,tc1,replaced by empty hole,9,large_washer_2,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,10,large_washer_1,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,16,M8_nuts_3,PRESENT,PRESENT,True
+missing,tc1,replaced by empty hole,22,hex nut style 1 gradeab_iso-7_BRep_1.019,ABSENT,ABSENT,True
+bystander,tc1,replaced by empty hole,23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,6,large_washer_5,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,7,large_washer_4,PRESENT,PRESENT,True
+missing,tc1,replaced by coin-like disc,8,large_washer_3,ABSENT,PRESENT,False
+bystander,tc1,replaced by coin-like disc,9,large_washer_2,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,10,large_washer_1,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,16,M8_nuts_3,PRESENT,PRESENT,True
+missing,tc1,replaced by coin-like disc,22,hex nut style 1 gradeab_iso-7_BRep_1.019,ABSENT,ABSENT,True
+bystander,tc1,replaced by coin-like disc,23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",6,large_washer_5,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",7,large_washer_4,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",9,large_washer_2,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",10,large_washer_1,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",16,M8_nuts_3,PRESENT,PRESENT,True
+missing,tc1,"bolt gone, washer left",22,hex nut style 1 gradeab_iso-7_BRep_1.019,ABSENT,ABSENT,True
+bystander,tc1,"bolt gone, washer left",23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+bystander,tc1,erased,6,large_washer_5,PRESENT,PRESENT,True
+bystander,tc1,erased,7,large_washer_4,PRESENT,PRESENT,True
+bystander,tc1,erased,8,large_washer_3,PRESENT,PRESENT,True
+missing,tc1,erased,9,large_washer_2,ABSENT,ABSENT,True
+bystander,tc1,erased,10,large_washer_1,PRESENT,PRESENT,True
+bystander,tc1,erased,16,M8_nuts_3,PRESENT,PRESENT,True
+bystander,tc1,erased,22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,True
+missing,tc1,erased,23,hex nut style 1 gradeab_iso-7_BRep_1.020,ABSENT,ABSENT,True
+bystander,tc1,erased,24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,PRESENT,True
+bystander,tc1,erased,25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,True
+bystander,tc1,erased,26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,True
+bystander,tc1,erased,32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,6,large_washer_5,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,7,large_washer_4,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,8,large_washer_3,PRESENT,PRESENT,True
+missing,tc1,replaced by empty hole,9,large_washer_2,ABSENT,ABSENT,True
+bystander,tc1,replaced by empty hole,10,large_washer_1,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,16,M8_nuts_3,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,True
+missing,tc1,replaced by empty hole,23,hex nut style 1 gradeab_iso-7_BRep_1.020,ABSENT,ABSENT,True
+bystander,tc1,replaced by empty hole,24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,6,large_washer_5,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,7,large_washer_4,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,8,large_washer_3,PRESENT,PRESENT,True
+missing,tc1,replaced by coin-like disc,9,large_washer_2,ABSENT,ABSENT,True
+bystander,tc1,replaced by coin-like disc,10,large_washer_1,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,16,M8_nuts_3,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,True
+missing,tc1,replaced by coin-like disc,23,hex nut style 1 gradeab_iso-7_BRep_1.020,ABSENT,ABSENT,True
+bystander,tc1,replaced by coin-like disc,24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",6,large_washer_5,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",7,large_washer_4,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",8,large_washer_3,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",10,large_washer_1,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",16,M8_nuts_3,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,True
+missing,tc1,"bolt gone, washer left",23,hex nut style 1 gradeab_iso-7_BRep_1.020,ABSENT,ABSENT,True
+bystander,tc1,"bolt gone, washer left",24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+bystander,tc1,erased,6,large_washer_5,PRESENT,PRESENT,True
+bystander,tc1,erased,7,large_washer_4,PRESENT,PRESENT,True
+bystander,tc1,erased,8,large_washer_3,PRESENT,PRESENT,True
+bystander,tc1,erased,9,large_washer_2,PRESENT,PRESENT,True
+missing,tc1,erased,10,large_washer_1,ABSENT,ABSENT,True
+bystander,tc1,erased,16,M8_nuts_3,PRESENT,PRESENT,True
+bystander,tc1,erased,22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,True
+bystander,tc1,erased,23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,True
+missing,tc1,erased,24,hex nut style 1 gradeab_iso-7_BRep_1.021,ABSENT,ABSENT,True
+bystander,tc1,erased,25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,True
+bystander,tc1,erased,26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,True
+bystander,tc1,erased,32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,6,large_washer_5,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,7,large_washer_4,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,8,large_washer_3,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,9,large_washer_2,PRESENT,PRESENT,True
+missing,tc1,replaced by empty hole,10,large_washer_1,ABSENT,ABSENT,True
+bystander,tc1,replaced by empty hole,16,M8_nuts_3,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,True
+missing,tc1,replaced by empty hole,24,hex nut style 1 gradeab_iso-7_BRep_1.021,ABSENT,ABSENT,True
+bystander,tc1,replaced by empty hole,25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,True
+bystander,tc1,replaced by empty hole,32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,6,large_washer_5,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,7,large_washer_4,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,8,large_washer_3,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,9,large_washer_2,PRESENT,PRESENT,True
+missing,tc1,replaced by coin-like disc,10,large_washer_1,ABSENT,PRESENT,False
+bystander,tc1,replaced by coin-like disc,16,M8_nuts_3,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,True
+missing,tc1,replaced by coin-like disc,24,hex nut style 1 gradeab_iso-7_BRep_1.021,ABSENT,ABSENT,True
+bystander,tc1,replaced by coin-like disc,25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,True
+bystander,tc1,replaced by coin-like disc,32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",6,large_washer_5,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",7,large_washer_4,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",8,large_washer_3,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",9,large_washer_2,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",16,M8_nuts_3,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,True
+missing,tc1,"bolt gone, washer left",24,hex nut style 1 gradeab_iso-7_BRep_1.021,ABSENT,ABSENT,True
+bystander,tc1,"bolt gone, washer left",25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,True
+bystander,tc1,"bolt gone, washer left",32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+bystander,tc1,erased,6,large_washer_5,PRESENT,PRESENT,True
+bystander,tc1,erased,7,large_washer_4,PRESENT,PRESENT,True
+bystander,tc1,erased,8,large_washer_3,PRESENT,PRESENT,True
+bystander,tc1,erased,9,large_washer_2,PRESENT,PRESENT,True
+bystander,tc1,erased,10,large_washer_1,PRESENT,PRESENT,True
+missing,tc1,erased,16,M8_nuts_3,ABSENT,ABSENT,True
+bystander,tc1,erased,22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,True
+bystander,tc1,erased,23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,True
+bystander,tc1,erased,24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,PRESENT,True
+bystander,tc1,erased,25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,True
+bystander,tc1,erased,26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,True
+bystander,tc1,erased,32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+bystander,tc1,erased,6,large_washer_5,PRESENT,PRESENT,True
+bystander,tc1,erased,7,large_washer_4,PRESENT,PRESENT,True
+bystander,tc1,erased,8,large_washer_3,PRESENT,PRESENT,True
+bystander,tc1,erased,9,large_washer_2,PRESENT,PRESENT,True
+bystander,tc1,erased,10,large_washer_1,PRESENT,PRESENT,True
+bystander,tc1,erased,16,M8_nuts_3,PRESENT,PRESENT,True
+bystander,tc1,erased,22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,True
+bystander,tc1,erased,23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,True
+bystander,tc1,erased,24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,PRESENT,True
+bystander,tc1,erased,25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,True
+bystander,tc1,erased,26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,True
+missing,tc1,erased,32,hex nut style 1 gradeab_iso-7_BRep_1.028,ABSENT,ABSENT,True
+nuisance,tc1,darker (gamma 1.6),2,box,PRESENT,PRESENT,True
+nuisance,tc1,darker (gamma 1.6),6,large_washer_5,PRESENT,PRESENT,True
+nuisance,tc1,darker (gamma 1.6),7,large_washer_4,PRESENT,PRESENT,True
+nuisance,tc1,darker (gamma 1.6),8,large_washer_3,PRESENT,PRESENT,True
+nuisance,tc1,darker (gamma 1.6),9,large_washer_2,PRESENT,PRESENT,True
+nuisance,tc1,darker (gamma 1.6),10,large_washer_1,PRESENT,PRESENT,True
+nuisance,tc1,darker (gamma 1.6),16,M8_nuts_3,PRESENT,PRESENT,True
+nuisance,tc1,darker (gamma 1.6),22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,True
+nuisance,tc1,darker (gamma 1.6),23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,True
+nuisance,tc1,darker (gamma 1.6),24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,PRESENT,True
+nuisance,tc1,darker (gamma 1.6),25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,True
+nuisance,tc1,darker (gamma 1.6),26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,True
+nuisance,tc1,darker (gamma 1.6),27,hex nut style 1 gradeab_iso-7_BRep_1.003,ABSENT,ABSENT,True
+nuisance,tc1,darker (gamma 1.6),32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+nuisance,tc1,brighter (gamma 0.65),2,box,PRESENT,PRESENT,True
+nuisance,tc1,brighter (gamma 0.65),6,large_washer_5,PRESENT,PRESENT,True
+nuisance,tc1,brighter (gamma 0.65),7,large_washer_4,PRESENT,PRESENT,True
+nuisance,tc1,brighter (gamma 0.65),8,large_washer_3,PRESENT,PRESENT,True
+nuisance,tc1,brighter (gamma 0.65),9,large_washer_2,PRESENT,PRESENT,True
+nuisance,tc1,brighter (gamma 0.65),10,large_washer_1,PRESENT,PRESENT,True
+nuisance,tc1,brighter (gamma 0.65),16,M8_nuts_3,PRESENT,PRESENT,True
+nuisance,tc1,brighter (gamma 0.65),22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,True
+nuisance,tc1,brighter (gamma 0.65),23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,True
+nuisance,tc1,brighter (gamma 0.65),24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,PRESENT,True
+nuisance,tc1,brighter (gamma 0.65),25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,True
+nuisance,tc1,brighter (gamma 0.65),26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,True
+nuisance,tc1,brighter (gamma 0.65),27,hex nut style 1 gradeab_iso-7_BRep_1.003,ABSENT,ABSENT,True
+nuisance,tc1,brighter (gamma 0.65),32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+nuisance,tc1,JPEG quality 25,2,box,PRESENT,PRESENT,True
+nuisance,tc1,JPEG quality 25,6,large_washer_5,PRESENT,PRESENT,True
+nuisance,tc1,JPEG quality 25,7,large_washer_4,PRESENT,PRESENT,True
+nuisance,tc1,JPEG quality 25,8,large_washer_3,PRESENT,PRESENT,True
+nuisance,tc1,JPEG quality 25,9,large_washer_2,PRESENT,PRESENT,True
+nuisance,tc1,JPEG quality 25,10,large_washer_1,PRESENT,PRESENT,True
+nuisance,tc1,JPEG quality 25,16,M8_nuts_3,PRESENT,PRESENT,True
+nuisance,tc1,JPEG quality 25,22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,True
+nuisance,tc1,JPEG quality 25,23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,True
+nuisance,tc1,JPEG quality 25,24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,PRESENT,True
+nuisance,tc1,JPEG quality 25,25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,True
+nuisance,tc1,JPEG quality 25,26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,True
+nuisance,tc1,JPEG quality 25,27,hex nut style 1 gradeab_iso-7_BRep_1.003,ABSENT,ABSENT,True
+nuisance,tc1,JPEG quality 25,32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+nuisance,tc1,blur sigma 3,2,box,PRESENT,PRESENT,True
+nuisance,tc1,blur sigma 3,6,large_washer_5,PRESENT,PRESENT,True
+nuisance,tc1,blur sigma 3,7,large_washer_4,PRESENT,PRESENT,True
+nuisance,tc1,blur sigma 3,8,large_washer_3,PRESENT,PRESENT,True
+nuisance,tc1,blur sigma 3,9,large_washer_2,PRESENT,PRESENT,True
+nuisance,tc1,blur sigma 3,10,large_washer_1,PRESENT,PRESENT,True
+nuisance,tc1,blur sigma 3,16,M8_nuts_3,PRESENT,PRESENT,True
+nuisance,tc1,blur sigma 3,22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,True
+nuisance,tc1,blur sigma 3,23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,True
+nuisance,tc1,blur sigma 3,24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,PRESENT,True
+nuisance,tc1,blur sigma 3,25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,True
+nuisance,tc1,blur sigma 3,26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,True
+nuisance,tc1,blur sigma 3,27,hex nut style 1 gradeab_iso-7_BRep_1.003,ABSENT,ABSENT,True
+nuisance,tc1,blur sigma 3,32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+nuisance,tc1,noise sigma 8,2,box,PRESENT,PRESENT,True
+nuisance,tc1,noise sigma 8,6,large_washer_5,PRESENT,PRESENT,True
+nuisance,tc1,noise sigma 8,7,large_washer_4,PRESENT,PRESENT,True
+nuisance,tc1,noise sigma 8,8,large_washer_3,PRESENT,PRESENT,True
+nuisance,tc1,noise sigma 8,9,large_washer_2,PRESENT,PRESENT,True
+nuisance,tc1,noise sigma 8,10,large_washer_1,PRESENT,PRESENT,True
+nuisance,tc1,noise sigma 8,16,M8_nuts_3,PRESENT,PRESENT,True
+nuisance,tc1,noise sigma 8,22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,True
+nuisance,tc1,noise sigma 8,23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,True
+nuisance,tc1,noise sigma 8,24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,PRESENT,True
+nuisance,tc1,noise sigma 8,25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,True
+nuisance,tc1,noise sigma 8,26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,True
+nuisance,tc1,noise sigma 8,27,hex nut style 1 gradeab_iso-7_BRep_1.003,ABSENT,ABSENT,True
+nuisance,tc1,noise sigma 8,32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+nuisance,tc1,warm light,2,box,PRESENT,PRESENT,True
+nuisance,tc1,warm light,6,large_washer_5,PRESENT,PRESENT,True
+nuisance,tc1,warm light,7,large_washer_4,PRESENT,PRESENT,True
+nuisance,tc1,warm light,8,large_washer_3,PRESENT,PRESENT,True
+nuisance,tc1,warm light,9,large_washer_2,PRESENT,PRESENT,True
+nuisance,tc1,warm light,10,large_washer_1,PRESENT,PRESENT,True
+nuisance,tc1,warm light,16,M8_nuts_3,PRESENT,PRESENT,True
+nuisance,tc1,warm light,22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,True
+nuisance,tc1,warm light,23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,True
+nuisance,tc1,warm light,24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,PRESENT,True
+nuisance,tc1,warm light,25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,True
+nuisance,tc1,warm light,26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,True
+nuisance,tc1,warm light,27,hex nut style 1 gradeab_iso-7_BRep_1.003,ABSENT,ABSENT,True
+nuisance,tc1,warm light,32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,2,box,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,6,large_washer_5,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,7,large_washer_4,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,8,large_washer_3,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,9,large_washer_2,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,10,large_washer_1,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,16,M8_nuts_3,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,27,hex nut style 1 gradeab_iso-7_BRep_1.003,ABSENT,ABSENT,True
+nuisance,tc1,mask off by 16px,32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,2,box,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,6,large_washer_5,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,7,large_washer_4,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,8,large_washer_3,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,9,large_washer_2,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,10,large_washer_1,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,16,M8_nuts_3,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,27,hex nut style 1 gradeab_iso-7_BRep_1.003,ABSENT,ABSENT,True
+nuisance,tc1,mask off by 16px,32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,2,box,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,6,large_washer_5,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,7,large_washer_4,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,8,large_washer_3,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,9,large_washer_2,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,10,large_washer_1,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,16,M8_nuts_3,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,27,hex nut style 1 gradeab_iso-7_BRep_1.003,ABSENT,ABSENT,True
+nuisance,tc1,mask off by 16px,32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,2,box,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,6,large_washer_5,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,7,large_washer_4,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,8,large_washer_3,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,9,large_washer_2,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,10,large_washer_1,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,16,M8_nuts_3,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,True
+nuisance,tc1,mask off by 16px,27,hex nut style 1 gradeab_iso-7_BRep_1.003,ABSENT,ABSENT,True
+nuisance,tc1,mask off by 16px,32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,True
+ps2 outer fastener,tc1,untouched,6,large_washer_5,not FAIL,PASS: within tolerance,True
+ps2 bolt head on washer,tc1,untouched,26,hex nut style 1 gradeab_iso-7_BRep_1.018,not FAIL,PASS: within tolerance,True
+ps2 outer fastener,tc1,moved 5 mm up,6,large_washer_5,position,"FAIL: position, overlap",True
+ps2 bolt head on washer,tc1,moved 5 mm up,26,hex nut style 1 gradeab_iso-7_BRep_1.018,position,"REVIEW: position, overlap (segmenters disagree)",True
+ps2 outer fastener,tc1,moved 5 mm right,6,large_washer_5,position,"FAIL: position, overlap",True
+ps2 bolt head on washer,tc1,moved 5 mm right,26,hex nut style 1 gradeab_iso-7_BRep_1.018,position,"REVIEW: position, overlap (segmenters disagree)",True
+ps2 outer fastener,tc1,moved 5 mm down,6,large_washer_5,position,"REVIEW: position, overlap (segmenters disagree)",True
+ps2 bolt head on washer,tc1,moved 5 mm down,26,hex nut style 1 gradeab_iso-7_BRep_1.018,position,"REVIEW: position, overlap (segmenters disagree)",True
+ps2 outer fastener,tc1,moved 5 mm left,6,large_washer_5,position,"REVIEW: position, size, orientation, overlap (segmenters disagree)",True
+ps2 bolt head on washer,tc1,moved 5 mm left,26,hex nut style 1 gradeab_iso-7_BRep_1.018,position,"REVIEW: position, overlap (segmenters disagree)",True
+ps2 outer fastener,tc1,35% larger,6,large_washer_5,size,"FAIL: position, size, overlap",True
+ps2 bolt head on washer,tc1,35% larger,26,hex nut style 1 gradeab_iso-7_BRep_1.018,size,"REVIEW: size, overlap (segmenters disagree)",True
+ps2 outer fastener,tc1,35% smaller,6,large_washer_5,size,REVIEW: overlap (segmenters disagree),False
+ps2 bolt head on washer,tc1,35% smaller,26,hex nut style 1 gradeab_iso-7_BRep_1.018,size,"REVIEW: size, overlap (segmenters disagree)",True
+ps2 outer fastener,tc1,untouched,7,large_washer_4,not FAIL,PASS: within tolerance,True
+ps2 bolt head on washer,tc1,untouched,25,hex nut style 1 gradeab_iso-7_BRep_1.017,not FAIL,PASS: within tolerance,True
+ps2 outer fastener,tc1,moved 5 mm up,7,large_washer_4,position,"FAIL: position, overlap",True
+ps2 bolt head on washer,tc1,moved 5 mm up,25,hex nut style 1 gradeab_iso-7_BRep_1.017,position,"FAIL: position, overlap",True
+ps2 outer fastener,tc1,moved 5 mm right,7,large_washer_4,position,FAIL: position,True
+ps2 bolt head on washer,tc1,moved 5 mm right,25,hex nut style 1 gradeab_iso-7_BRep_1.017,position,"REVIEW: position, overlap (segmenters disagree)",True
+ps2 outer fastener,tc1,moved 5 mm down,7,large_washer_4,position,"REVIEW: position, orientation, overlap (segmenters disagree)",True
+ps2 bolt head on washer,tc1,moved 5 mm down,25,hex nut style 1 gradeab_iso-7_BRep_1.017,position,"REVIEW: position, overlap (segmenters disagree)",True
+ps2 outer fastener,tc1,moved 5 mm left,7,large_washer_4,position,"FAIL: position, overlap",True
+ps2 bolt head on washer,tc1,moved 5 mm left,25,hex nut style 1 gradeab_iso-7_BRep_1.017,position,"REVIEW: position, overlap (segmenters disagree)",True
+ps2 outer fastener,tc1,35% larger,7,large_washer_4,size,"REVIEW: size, orientation, overlap (segmenters disagree)",True
+ps2 bolt head on washer,tc1,35% larger,25,hex nut style 1 gradeab_iso-7_BRep_1.017,size,"REVIEW: size, overlap (segmenters disagree)",True
+ps2 outer fastener,tc1,35% smaller,7,large_washer_4,size,"FAIL: size, orientation, overlap",True
+ps2 bolt head on washer,tc1,35% smaller,25,hex nut style 1 gradeab_iso-7_BRep_1.017,size,"REVIEW: size, overlap (segmenters disagree)",True
+ps2 outer fastener,tc1,untouched,8,large_washer_3,not FAIL,"REVIEW: position, overlap (segmenters disagree)",True
+ps2 bolt head on washer,tc1,untouched,22,hex nut style 1 gradeab_iso-7_BRep_1.019,not FAIL,REVIEW: overlap (segmenters disagree),True
+ps2 outer fastener,tc1,moved 5 mm up,8,large_washer_3,position,"FAIL: position, overlap",True
+ps2 bolt head on washer,tc1,moved 5 mm up,22,hex nut style 1 gradeab_iso-7_BRep_1.019,position,"REVIEW: position, size, overlap (segmenters disagree)",True
+ps2 outer fastener,tc1,moved 5 mm right,8,large_washer_3,position,"REVIEW: position, overlap (segmenters disagree)",True
+ps2 bolt head on washer,tc1,moved 5 mm right,22,hex nut style 1 gradeab_iso-7_BRep_1.019,position,"REVIEW: position, orientation, overlap (segmenters disagree)",True
+ps2 outer fastener,tc1,moved 5 mm down,8,large_washer_3,position,"FAIL: position, overlap",True
+ps2 bolt head on washer,tc1,moved 5 mm down,22,hex nut style 1 gradeab_iso-7_BRep_1.019,position,"FAIL: position, size, orientation, overlap",True
+ps2 outer fastener,tc1,moved 5 mm left,8,large_washer_3,position,"FAIL: position, overlap",True
+ps2 bolt head on washer,tc1,moved 5 mm left,22,hex nut style 1 gradeab_iso-7_BRep_1.019,position,REVIEW: orientation (segmenters disagree),False
+ps2 outer fastener,tc1,35% larger,8,large_washer_3,size,"REVIEW: position, size, orientation, overlap (segmenters disagree)",True
+ps2 bolt head on washer,tc1,35% larger,22,hex nut style 1 gradeab_iso-7_BRep_1.019,size,"REVIEW: position, size, overlap (segmenters disagree)",True
+ps2 outer fastener,tc1,35% smaller,8,large_washer_3,size,"FAIL: size, overlap",True
+ps2 bolt head on washer,tc1,35% smaller,22,hex nut style 1 gradeab_iso-7_BRep_1.019,size,"REVIEW: size, orientation, overlap (segmenters disagree)",True
+ps2 outer fastener,tc1,untouched,9,large_washer_2,not FAIL,PASS: within tolerance,True
+ps2 bolt head on washer,tc1,untouched,23,hex nut style 1 gradeab_iso-7_BRep_1.020,not FAIL,"REVIEW: position, size, overlap (segmenters disagree)",True
+ps2 outer fastener,tc1,moved 5 mm up,9,large_washer_2,position,"FAIL: position, overlap",True
+ps2 bolt head on washer,tc1,moved 5 mm up,23,hex nut style 1 gradeab_iso-7_BRep_1.020,position,"REVIEW: position, size, overlap (segmenters disagree)",True
+ps2 outer fastener,tc1,moved 5 mm right,9,large_washer_2,position,"FAIL: position, overlap",True
+ps2 bolt head on washer,tc1,moved 5 mm right,23,hex nut style 1 gradeab_iso-7_BRep_1.020,position,"REVIEW: position, overlap (segmenters disagree)",True
+ps2 outer fastener,tc1,moved 5 mm down,9,large_washer_2,position,"FAIL: position, overlap",True
+ps2 bolt head on washer,tc1,moved 5 mm down,23,hex nut style 1 gradeab_iso-7_BRep_1.020,position,"REVIEW: position, overlap (segmenters disagree)",True
+ps2 outer fastener,tc1,moved 5 mm left,9,large_washer_2,position,"FAIL: position, overlap",True
+ps2 bolt head on washer,tc1,moved 5 mm left,23,hex nut style 1 gradeab_iso-7_BRep_1.020,position,"REVIEW: position, overlap (segmenters disagree)",True
+ps2 outer fastener,tc1,35% larger,9,large_washer_2,size,PASS: within tolerance,False
+ps2 bolt head on washer,tc1,35% larger,23,hex nut style 1 gradeab_iso-7_BRep_1.020,size,"REVIEW: position, overlap (segmenters disagree)",False
+ps2 outer fastener,tc1,35% smaller,9,large_washer_2,size,"FAIL: size, overlap",True
+ps2 bolt head on washer,tc1,35% smaller,23,hex nut style 1 gradeab_iso-7_BRep_1.020,size,"REVIEW: size, overlap (segmenters disagree)",True
+ps2 outer fastener,tc1,untouched,10,large_washer_1,not FAIL,PASS: within tolerance,True
+ps2 bolt head on washer,tc1,untouched,24,hex nut style 1 gradeab_iso-7_BRep_1.021,not FAIL,"REVIEW: position, overlap (segmenters disagree)",True
+ps2 outer fastener,tc1,moved 5 mm up,10,large_washer_1,position,"FAIL: position, overlap",True
+ps2 bolt head on washer,tc1,moved 5 mm up,24,hex nut style 1 gradeab_iso-7_BRep_1.021,position,"REVIEW: position, size, overlap (segmenters disagree)",True
+ps2 outer fastener,tc1,moved 5 mm right,10,large_washer_1,position,"FAIL: position, overlap",True
+ps2 bolt head on washer,tc1,moved 5 mm right,24,hex nut style 1 gradeab_iso-7_BRep_1.021,position,"REVIEW: position, overlap (segmenters disagree)",True
+ps2 outer fastener,tc1,moved 5 mm down,10,large_washer_1,position,"FAIL: position, overlap",True
+ps2 bolt head on washer,tc1,moved 5 mm down,24,hex nut style 1 gradeab_iso-7_BRep_1.021,position,"REVIEW: position, size, overlap (segmenters disagree)",True
+ps2 outer fastener,tc1,moved 5 mm left,10,large_washer_1,position,FAIL: position,True
+ps2 bolt head on washer,tc1,moved 5 mm left,24,hex nut style 1 gradeab_iso-7_BRep_1.021,position,"REVIEW: position, overlap (segmenters disagree)",True
+ps2 outer fastener,tc1,35% larger,10,large_washer_1,size,"FAIL: size, overlap",True
+ps2 bolt head on washer,tc1,35% larger,24,hex nut style 1 gradeab_iso-7_BRep_1.021,size,"FAIL: position, size, overlap",True
+ps2 outer fastener,tc1,35% smaller,10,large_washer_1,size,"FAIL: size, overlap",True
+ps2 bolt head on washer,tc1,35% smaller,24,hex nut style 1 gradeab_iso-7_BRep_1.021,size,"REVIEW: size, overlap (segmenters disagree)",True
+missing,tc2,erased,15,Bolts_M10_5,ABSENT,ABSENT,True
+bystander,tc2,erased,19,Bolts_M10_1,PRESENT,PRESENT,True
+bystander,tc2,erased,28,Bolts_M8_4,PRESENT,PRESENT,True
+bystander,tc2,erased,29,Bolts_M8_3,PRESENT,PRESENT,True
+bystander,tc2,erased,15,Bolts_M10_5,PRESENT,PRESENT,True
+missing,tc2,erased,19,Bolts_M10_1,ABSENT,ABSENT,True
+bystander,tc2,erased,28,Bolts_M8_4,PRESENT,PRESENT,True
+bystander,tc2,erased,29,Bolts_M8_3,PRESENT,PRESENT,True
+bystander,tc2,erased,15,Bolts_M10_5,PRESENT,PRESENT,True
+bystander,tc2,erased,19,Bolts_M10_1,PRESENT,PRESENT,True
+missing,tc2,erased,28,Bolts_M8_4,ABSENT,ABSENT,True
+bystander,tc2,erased,29,Bolts_M8_3,PRESENT,PRESENT,True
+bystander,tc2,replaced by empty hole,15,Bolts_M10_5,PRESENT,PRESENT,True
+bystander,tc2,replaced by empty hole,19,Bolts_M10_1,PRESENT,PRESENT,True
+missing,tc2,replaced by empty hole,28,Bolts_M8_4,ABSENT,ABSENT,True
+bystander,tc2,replaced by empty hole,29,Bolts_M8_3,PRESENT,PRESENT,True
+bystander,tc2,replaced by coin-like disc,15,Bolts_M10_5,PRESENT,PRESENT,True
+bystander,tc2,replaced by coin-like disc,19,Bolts_M10_1,PRESENT,PRESENT,True
+missing,tc2,replaced by coin-like disc,28,Bolts_M8_4,ABSENT,ABSENT,True
+bystander,tc2,replaced by coin-like disc,29,Bolts_M8_3,PRESENT,PRESENT,True
+bystander,tc2,erased,15,Bolts_M10_5,PRESENT,PRESENT,True
+bystander,tc2,erased,19,Bolts_M10_1,PRESENT,PRESENT,True
+bystander,tc2,erased,28,Bolts_M8_4,PRESENT,PRESENT,True
+missing,tc2,erased,29,Bolts_M8_3,ABSENT,ABSENT,True
+bystander,tc2,replaced by empty hole,15,Bolts_M10_5,PRESENT,PRESENT,True
+bystander,tc2,replaced by empty hole,19,Bolts_M10_1,PRESENT,PRESENT,True
+bystander,tc2,replaced by empty hole,28,Bolts_M8_4,PRESENT,PRESENT,True
+missing,tc2,replaced by empty hole,29,Bolts_M8_3,ABSENT,ABSENT,True
+bystander,tc2,replaced by coin-like disc,15,Bolts_M10_5,PRESENT,PRESENT,True
+bystander,tc2,replaced by coin-like disc,19,Bolts_M10_1,PRESENT,PRESENT,True
+bystander,tc2,replaced by coin-like disc,28,Bolts_M8_4,PRESENT,PRESENT,True
+missing,tc2,replaced by coin-like disc,29,Bolts_M8_3,ABSENT,ABSENT,True
+nuisance,tc2,darker (gamma 1.6),2,Side cover-1,PRESENT,PRESENT,True
+nuisance,tc2,darker (gamma 1.6),15,Bolts_M10_5,PRESENT,PRESENT,True
+nuisance,tc2,darker (gamma 1.6),19,Bolts_M10_1,PRESENT,PRESENT,True
+nuisance,tc2,darker (gamma 1.6),28,Bolts_M8_4,PRESENT,PRESENT,True
+nuisance,tc2,darker (gamma 1.6),29,Bolts_M8_3,PRESENT,PRESENT,True
+nuisance,tc2,darker (gamma 1.6),30,Bolts_M8_2,ABSENT,ABSENT,True
+nuisance,tc2,darker (gamma 1.6),31,Bolts_M8_1,ABSENT,ABSENT,True
+nuisance,tc2,darker (gamma 1.6),32,Box,PRESENT,PRESENT,True
+nuisance,tc2,brighter (gamma 0.65),2,Side cover-1,PRESENT,PRESENT,True
+nuisance,tc2,brighter (gamma 0.65),15,Bolts_M10_5,PRESENT,PRESENT,True
+nuisance,tc2,brighter (gamma 0.65),19,Bolts_M10_1,PRESENT,PRESENT,True
+nuisance,tc2,brighter (gamma 0.65),28,Bolts_M8_4,PRESENT,PRESENT,True
+nuisance,tc2,brighter (gamma 0.65),29,Bolts_M8_3,PRESENT,PRESENT,True
+nuisance,tc2,brighter (gamma 0.65),30,Bolts_M8_2,ABSENT,ABSENT,True
+nuisance,tc2,brighter (gamma 0.65),31,Bolts_M8_1,ABSENT,ABSENT,True
+nuisance,tc2,brighter (gamma 0.65),32,Box,PRESENT,PRESENT,True
+nuisance,tc2,JPEG quality 25,2,Side cover-1,PRESENT,PRESENT,True
+nuisance,tc2,JPEG quality 25,15,Bolts_M10_5,PRESENT,PRESENT,True
+nuisance,tc2,JPEG quality 25,19,Bolts_M10_1,PRESENT,PRESENT,True
+nuisance,tc2,JPEG quality 25,28,Bolts_M8_4,PRESENT,PRESENT,True
+nuisance,tc2,JPEG quality 25,29,Bolts_M8_3,PRESENT,PRESENT,True
+nuisance,tc2,JPEG quality 25,30,Bolts_M8_2,ABSENT,ABSENT,True
+nuisance,tc2,JPEG quality 25,31,Bolts_M8_1,ABSENT,ABSENT,True
+nuisance,tc2,JPEG quality 25,32,Box,PRESENT,PRESENT,True
+nuisance,tc2,blur sigma 3,2,Side cover-1,PRESENT,PRESENT,True
+nuisance,tc2,blur sigma 3,15,Bolts_M10_5,PRESENT,PRESENT,True
+nuisance,tc2,blur sigma 3,19,Bolts_M10_1,PRESENT,PRESENT,True
+nuisance,tc2,blur sigma 3,28,Bolts_M8_4,PRESENT,PRESENT,True
+nuisance,tc2,blur sigma 3,29,Bolts_M8_3,PRESENT,PRESENT,True
+nuisance,tc2,blur sigma 3,30,Bolts_M8_2,ABSENT,ABSENT,True
+nuisance,tc2,blur sigma 3,31,Bolts_M8_1,ABSENT,ABSENT,True
+nuisance,tc2,blur sigma 3,32,Box,PRESENT,PRESENT,True
+nuisance,tc2,noise sigma 8,2,Side cover-1,PRESENT,PRESENT,True
+nuisance,tc2,noise sigma 8,15,Bolts_M10_5,PRESENT,PRESENT,True
+nuisance,tc2,noise sigma 8,19,Bolts_M10_1,PRESENT,PRESENT,True
+nuisance,tc2,noise sigma 8,28,Bolts_M8_4,PRESENT,PRESENT,True
+nuisance,tc2,noise sigma 8,29,Bolts_M8_3,PRESENT,PRESENT,True
+nuisance,tc2,noise sigma 8,30,Bolts_M8_2,ABSENT,ABSENT,True
+nuisance,tc2,noise sigma 8,31,Bolts_M8_1,ABSENT,ABSENT,True
+nuisance,tc2,noise sigma 8,32,Box,PRESENT,PRESENT,True
+nuisance,tc2,warm light,2,Side cover-1,PRESENT,PRESENT,True
+nuisance,tc2,warm light,15,Bolts_M10_5,PRESENT,PRESENT,True
+nuisance,tc2,warm light,19,Bolts_M10_1,PRESENT,PRESENT,True
+nuisance,tc2,warm light,28,Bolts_M8_4,PRESENT,PRESENT,True
+nuisance,tc2,warm light,29,Bolts_M8_3,PRESENT,PRESENT,True
+nuisance,tc2,warm light,30,Bolts_M8_2,ABSENT,ABSENT,True
+nuisance,tc2,warm light,31,Bolts_M8_1,ABSENT,ABSENT,True
+nuisance,tc2,warm light,32,Box,PRESENT,PRESENT,True
+nuisance,tc2,mask off by 12px,2,Side cover-1,PRESENT,PRESENT,True
+nuisance,tc2,mask off by 12px,15,Bolts_M10_5,PRESENT,PRESENT,True
+nuisance,tc2,mask off by 12px,19,Bolts_M10_1,PRESENT,PRESENT,True
+nuisance,tc2,mask off by 12px,28,Bolts_M8_4,PRESENT,PRESENT,True
+nuisance,tc2,mask off by 12px,29,Bolts_M8_3,PRESENT,PRESENT,True
+nuisance,tc2,mask off by 12px,30,Bolts_M8_2,ABSENT,ABSENT,True
+nuisance,tc2,mask off by 12px,31,Bolts_M8_1,ABSENT,ABSENT,True
+nuisance,tc2,mask off by 12px,32,Box,PRESENT,PRESENT,True
+nuisance,tc2,mask off by 12px,2,Side cover-1,PRESENT,PRESENT,True
+nuisance,tc2,mask off by 12px,15,Bolts_M10_5,PRESENT,PRESENT,True
+nuisance,tc2,mask off by 12px,19,Bolts_M10_1,PRESENT,PRESENT,True
+nuisance,tc2,mask off by 12px,28,Bolts_M8_4,PRESENT,PRESENT,True
+nuisance,tc2,mask off by 12px,29,Bolts_M8_3,PRESENT,PRESENT,True
+nuisance,tc2,mask off by 12px,30,Bolts_M8_2,ABSENT,ABSENT,True
+nuisance,tc2,mask off by 12px,31,Bolts_M8_1,ABSENT,ABSENT,True
+nuisance,tc2,mask off by 12px,32,Box,PRESENT,PRESENT,True
+nuisance,tc2,mask off by 12px,2,Side cover-1,PRESENT,PRESENT,True
+nuisance,tc2,mask off by 12px,15,Bolts_M10_5,PRESENT,PRESENT,True
+nuisance,tc2,mask off by 12px,19,Bolts_M10_1,PRESENT,PRESENT,True
+nuisance,tc2,mask off by 12px,28,Bolts_M8_4,PRESENT,PRESENT,True
+nuisance,tc2,mask off by 12px,29,Bolts_M8_3,PRESENT,PRESENT,True
+nuisance,tc2,mask off by 12px,30,Bolts_M8_2,ABSENT,ABSENT,True
+nuisance,tc2,mask off by 12px,31,Bolts_M8_1,ABSENT,ABSENT,True
+nuisance,tc2,mask off by 12px,32,Box,PRESENT,PRESENT,True
+nuisance,tc2,mask off by 12px,2,Side cover-1,PRESENT,PRESENT,True
+nuisance,tc2,mask off by 12px,15,Bolts_M10_5,PRESENT,PRESENT,True
+nuisance,tc2,mask off by 12px,19,Bolts_M10_1,PRESENT,PRESENT,True
+nuisance,tc2,mask off by 12px,28,Bolts_M8_4,PRESENT,PRESENT,True
+nuisance,tc2,mask off by 12px,29,Bolts_M8_3,PRESENT,PRESENT,True
+nuisance,tc2,mask off by 12px,30,Bolts_M8_2,ABSENT,ABSENT,True
+nuisance,tc2,mask off by 12px,31,Bolts_M8_1,ABSENT,ABSENT,True
+nuisance,tc2,mask off by 12px,32,Box,PRESENT,PRESENT,True
+ps2 outer fastener,tc2,untouched,28,Bolts_M8_4,not FAIL,PASS: within tolerance,True
+ps2 outer fastener,tc2,moved 5 mm up,28,Bolts_M8_4,position,"REVIEW: position, overlap (segmenters disagree)",True
+ps2 outer fastener,tc2,moved 5 mm right,28,Bolts_M8_4,position,"FAIL: position, overlap",True
+ps2 outer fastener,tc2,moved 5 mm down,28,Bolts_M8_4,position,"FAIL: position, overlap",True
+ps2 outer fastener,tc2,moved 5 mm left,28,Bolts_M8_4,position,"REVIEW: position, overlap (segmenters disagree)",True
+ps2 outer fastener,tc2,35% larger,28,Bolts_M8_4,size,"REVIEW: size, overlap (segmenters disagree)",True
+ps2 outer fastener,tc2,35% smaller,28,Bolts_M8_4,size,"FAIL: size, overlap",True
+ps2 outer fastener,tc2,untouched,29,Bolts_M8_3,not FAIL,PASS: within tolerance,True
+ps2 outer fastener,tc2,moved 5 mm up,29,Bolts_M8_3,position,"FAIL: position, overlap",True
+ps2 outer fastener,tc2,moved 5 mm right,29,Bolts_M8_3,position,"FAIL: position, overlap",True
+ps2 outer fastener,tc2,moved 5 mm down,29,Bolts_M8_3,position,"FAIL: position, overlap",True
+ps2 outer fastener,tc2,moved 5 mm left,29,Bolts_M8_3,position,"FAIL: position, overlap",True
+ps2 outer fastener,tc2,35% larger,29,Bolts_M8_3,size,"FAIL: size, overlap",True
+ps2 outer fastener,tc2,35% smaller,29,Bolts_M8_3,size,"FAIL: size, overlap",True

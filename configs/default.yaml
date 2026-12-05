@@ -1,0 +1,74 @@
+# All tunables live here. Cue midpoints were calibrated on the 5 supplied photos, so treat them as
+# starting values and re-check them with scripts/stress_test.py on any new product or camera.
+
+visibility:                 # which parts can be judged from this viewpoint at all
+  min_px: 500               # cleaned mask area
+  min_inradius: 5           # px; rejects long thin slivers
+  min_component_frac: 0.2   # drop fragments smaller than this share of the biggest piece
+
+structure:
+  min_frac_of_model: 0.05   # a part larger than this share of the model is a carrier (box, plate)
+  contour_tol_frac: 0.006   # tolerance band around the CAD outline, share of image width
+
+registration:               # translation-only ECC; a homography over-fits a 3D box
+  work_width: 800
+  max_shift_frac: 0.01      # ignore the refinement if it wants to move further than this
+
+# Each cue becomes a 0..1 score with sigmoid((value - mid) / scale).
+# A part is PRESENT only if every applicable cue scores >= 0.5 (weakest link decides).
+cues:
+  relief:     {mid: 9.0,  scale: 2.5}    # std(luminance) * share of non-flat pixels inside the part
+  background: {mid: 0.35, scale: 0.06}   # Hellinger distance part vs. background (silhouette parts)
+  cad:        {mid: 0.365, scale: 0.05}  # DINOv2: direction agreement of (part - surface), real vs CAD
+  peer:       {mid: 0.45, scale: 0.05}   # DINOv2: best similarity to a confirmed identical part
+  contour:    {mid: 0.45, scale: 0.08}   # carriers only: share of CAD outline backed by photo edges
+
+reference:
+  changed_below_ssim: 0.80  # flag only: "differs from golden photo" is not the same as "absent"
+
+deep:
+  model: facebook/dinov2-small
+  grid: 37                  # 37 x 37 patches of 14 px = 518 px input
+  pad: 0.5                  # context around the part, share of its longer side
+  peer_cad_sim: 0.80        # CAD features this similar => same kind of part
+  peer_min_anchors: 2
+
+ps2:
+  segmenter: sam2           # sam2 | grabcut
+  sam_model: facebook/sam2.1-hiera-tiny
+  pad: 0.6
+  min_seg_agreement: 0.80   # SAM 2 vs GrabCut IoU; an out-of-tolerance part below this is REVIEW, not FAIL
+  min_elongation: 1.10      # below this the outline is round / hexagonal and has no usable axis
+  # Set just above the measurement noise seen on the untouched photos. These are NOT drawing
+  # tolerances: a single uncalibrated phone photo cannot resolve those.
+  tolerance:
+    position_mm: 2.5        # centroid offset
+    size_ratio: 0.25        # |ratio - 1| of major / minor axis and bbox
+    area_ratio: 0.45
+    angle_deg: 15
+    min_iou: 0.65
+
+# Known reference dimension used for px -> mm. ASSUMED, not supplied with the data: derived by taking
+# the hex heads as standard M10 (17 mm) and M8 (13 mm) across flats. Replace with the CAD dimension.
+default_reference_width_mm: 200
+
+cases:
+  tc1:
+    dir: data/AI_sample_CAD
+    cad: FG_00.png
+    mask: Mask_00_00.bmp
+    json: "0000.json"
+    reference_width_mm: 160
+    images:
+      TC1_BG_00:      {file: BG_00.png}
+      TC1_TestImage1: {file: BG_00_TestImage.png,  reference: BG_00.png}
+      TC1_TestImage2: {file: BG_00_TestImage2.png, reference: BG_00.png}
+      TC1_TestImage3: {file: BG_00_TestImage3.png, reference: BG_00.png}
+  tc2:
+    dir: data/AI_sample_CAD/TestCase2
+    cad: FG_00.png
+    mask: Mask_00_00.bmp
+    json: "0000.json"
+    reference_width_mm: 200
+    images:
+      TC2_BG_00: {file: BG_00.png}

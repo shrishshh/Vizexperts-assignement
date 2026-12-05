@@ -1,0 +1,33 @@
+part,stencil,mask_px,visible_px,carrier,relief,relief_score,background,background_score,cad,cad_score,peer,peer_score,contour,contour_score,ref_ssim,changed_vs_ref,status,confidence,reason
+side_cover,1,4333,0,False,,,,,,,,,,,,False,NOT VISIBLE,,only edge slivers visible
+box,2,2672169,2672128,True,,,,,,,,,1.0,0.999,1.0,False,PRESENT,0.999,all cues agree
+slanted_plate,3,358,0,False,,,,,,,,,,,,False,NOT VISIBLE,,only edge slivers visible
+small_washer_2,4,700,0,False,,,,,,,,,,,,False,NOT VISIBLE,,only edge slivers visible
+small_washer_1,5,531,0,False,,,,,,,,,,,,False,NOT VISIBLE,,only edge slivers visible
+large_washer_5,6,14443,13900,False,14.113,0.885,,,0.631,0.995,0.921,1.0,,,1.0,False,PRESENT,0.885,all cues agree
+large_washer_4,7,25535,25265,False,15.939,0.941,,,0.717,0.999,0.664,0.986,,,0.898,False,PRESENT,0.941,all cues agree
+large_washer_3,8,12775,12519,False,23.035,0.996,,,0.685,0.998,0.921,1.0,,,1.0,False,PRESENT,0.996,all cues agree
+large_washer_2,9,17200,17053,False,22.934,0.996,,,0.734,0.999,0.678,0.99,,,1.0,False,PRESENT,0.99,all cues agree
+large_washer_1,10,23418,23389,False,18.324,0.977,,,0.799,1.0,0.858,1.0,,,1.0,False,PRESENT,0.977,all cues agree
+M10_nuts_5,11,291,0,False,,,,,,,,,,,,False,NOT VISIBLE,,only edge slivers visible
+M10_nuts_4,12,211,0,False,,,,,,,,,,,,False,NOT VISIBLE,,only edge slivers visible
+M10_nuts_3,13,199,0,False,,,,,,,,,,,,False,NOT VISIBLE,,only edge slivers visible
+M10_nuts_2,14,72,0,False,,,,,,,,,,,,False,NOT VISIBLE,,only edge slivers visible
+M10_nuts_1,15,105,0,False,,,,,,,,,,,,False,NOT VISIBLE,,only edge slivers visible
+M8_nuts_3,16,6916,6476,False,11.151,0.703,,,0.629,0.995,,,,,1.0,False,PRESENT,0.703,all cues agree
+M8_nuts_6,17,267,0,False,,,,,,,,,,,,False,NOT VISIBLE,,only edge slivers visible
+M8_nuts_5,18,114,0,False,,,,,,,,,,,,False,NOT VISIBLE,,only edge slivers visible
+M8_nuts_4,19,84,0,False,,,,,,,,,,,,False,NOT VISIBLE,,only edge slivers visible
+M8_nuts_1,20,394,0,False,,,,,,,,,,,,False,NOT VISIBLE,,only edge slivers visible
+M8_nuts_2,21,109,0,False,,,,,,,,,,,,False,NOT VISIBLE,,only edge slivers visible
+hex nut style 1 gradeab_iso-7_BRep_1.019,22,20258,20255,False,24.578,0.998,,,0.567,0.983,0.866,1.0,,,1.0,False,PRESENT,0.983,all cues agree
+hex nut style 1 gradeab_iso-7_BRep_1.020,23,24811,24809,False,23.183,0.997,,,0.687,0.998,0.845,1.0,,,1.0,False,PRESENT,0.997,all cues agree
+hex nut style 1 gradeab_iso-7_BRep_1.021,24,30763,30682,False,25.428,0.999,,,0.565,0.982,0.87,1.0,,,1.0,False,PRESENT,0.982,all cues agree
+hex nut style 1 gradeab_iso-7_BRep_1.017,25,31493,31493,False,7.031,0.313,,,0.479,0.908,0.373,0.177,,,0.532,True,ABSENT,0.823,unlike the other parts of the same type in this photo
+hex nut style 1 gradeab_iso-7_BRep_1.018,26,20102,20102,False,15.45,0.93,,,0.479,0.908,0.87,1.0,,,1.0,False,PRESENT,0.908,all cues agree
+hex nut style 1 gradeab_iso-7_BRep_1.003,27,3107,3107,False,38.015,1.0,0.18,0.056,0.19,0.03,,,,,1.0,False,ABSENT,0.97,does not look like the CAD part
+hex nut style 1 gradeab_iso-7_BRep_1.004,28,18,0,False,,,,,,,,,,,,False,NOT VISIBLE,,only edge slivers visible
+hex nut style 1 gradeab_iso-7_BRep_1.001,29,0,0,False,,,,,,,,,,,,False,NOT VISIBLE,,not in this view
+hex nut style 1 gradeab_iso-7_BRep_1.002,30,0,0,False,,,,,,,,,,,,False,NOT VISIBLE,,not in this view
+hex nut style 1 gradeab_iso-7_BRep_1.027,31,0,0,False,,,,,,,,,,,,False,NOT VISIBLE,,not in this view
+hex nut style 1 gradeab_iso-7_BRep_1.028,32,5565,5553,False,32.084,1.0,,,0.732,0.999,,,,,1.0,False,PRESENT,0.999,all cues agree

@@ -1,0 +1,15 @@
+# Core (enough for: python run.py --no-deep)
+numpy>=1.26
+opencv-python-headless>=4.9
+scikit-image>=0.22
+pandas>=2.1
+pyyaml>=6.0
+pillow>=10.0
+matplotlib>=3.8
+# Deep cues (DINOv2) and PS2 segmentation (SAM 2.1); CPU wheels are fine
+torch>=2.3
+transformers>=4.56   # first version with Sam2Model
+# App, report, tests
+streamlit>=1.40
+reportlab>=4.0
+pytest>=8.0

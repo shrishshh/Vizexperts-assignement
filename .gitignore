@@ -1,0 +1,9 @@
+# Raw sample data (~150 MB). Put the unzipped AI_sample_CAD folder in data/ (see README).
+data/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
+# Large regenerated artefacts; the panels / tables / CSVs in outputs/ are small and kept.
+outputs/**/*_table.png

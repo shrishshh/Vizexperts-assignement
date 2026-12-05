@@ -1,30 +1,33 @@
 # CAD vs real: is every part there, and in the right place?
 
-Solution to the VizExperts AI Developer Intern assignment.
+Checks a real photo of an assembly against its CAD render, part by part: **PS1** says whether each part is PRESENT, ABSENT or NOT VISIBLE, and **PS2** measures position, size and orientation of the present parts. Pretrained models only (DINOv2, SAM 2), no training; `--no-deep` runs without them.
 
-* **PS1 (working code):** for every part in the JSON, decide PRESENT / ABSENT / NOT VISIBLE in the real photo, and highlight it on both the CAD render and the photo.
-* **PS2 (architecture + working prototype):** for the present parts, measure position, size and orientation against the CAD and apply tolerances.
+![PS1 on test case 2: CAD render (left) and photo (right); green = present, red = absent, grey = not visible](assets/tc2_ps1_panel.jpg)
 
-![PS1 result on TestImage1](outputs/TC1_TestImage1_ps1_panel.jpg)
+| Photo | Present / Absent / Not visible | Absent parts |
+|---|---|---|
+| TC1_BG_00 (untouched) | 13 / 1 / 18 | #27 side bolt head |
+| TC1_TestImage1 | 11 / 3 / 18 | #10 washer, #24 bolt, #27 |
+| TC1_TestImage2 | 13 / 1 / 18 | #27 |
+| TC1_TestImage3 | 12 / 2 / 18 | #25 bolt, #27 |
+| TC2_BG_00 | 6 / 2 / 24 | #30, #31 (top M8 bolts, empty holes) |
 
-## Results
+Submission PDF: [`submission/VizExperts_AI_Assignment_23BCE0106.pdf`](submission/VizExperts_AI_Assignment_23BCE0106.pdf) · Quick start: [How to run](#how-to-run)
 
-| Photo | Present | Absent | Not visible | Absent parts | PS2 pass / review / fail |
-|---|---|---|---|---|---|
-| TC1_BG_00 | 13 | 1 | 18 | #27 | 7 / 4 / 1 |
-| TC1_TestImage1 | 11 | 3 | 18 | #10 washer, #24 bolt, #27 | 6 / 3 / 1 |
-| TC1_TestImage2 | 13 | 1 | 18 | #27 | 7 / 4 / 1 |
-| TC1_TestImage3 | 12 | 2 | 18 | #25 bolt, #27 | 5 / 5 / 1 |
-| TC2_BG_00 | 6 | 2 | 24 | #30, #31 (top M8 bolts) | 2 / 2 / 0 |
+## Key findings
 
-Each verdict was checked by eye against the full-resolution photo:
+Every verdict was checked by eye against the full-resolution photo.
 
-* **TestImage1**: the top-right washer and bolt are painted out.
-* **TestImage2**: the top-right fastener is *not* missing. It was cut out, rotated by about 80° and pasted back. PS1 correctly reports it PRESENT, and PS2 flags the washer's orientation (+84°, REVIEW).
-* **TestImage3**: the top-left bolt head is scribbled over. The bolt is ABSENT while its washer is PRESENT.
-* **#27 (every test case 1 photo)**: the CAD shows a bolt head sticking out of the left side near the top, but the photo only shows carpet there. A side bolt does stick out about 700 px lower on the same edge, so the side bolts seem to be fitted in different holes than in the CAD.
-* **Test case 2**: the top two M8 bolts are empty holes. The empty holes are dark circles of the same size as the bolt heads, but they have no relief and don't look like the CAD bolt, so they are not mistaken for parts.
-* **PS2 known false alarm**: #16 (the nut seen through the box) FAILs on every test case 1 photo, including the untouched one. Its outline includes its shadow: the height ratio is 1.26 against a 1.25 limit.
+* **TestImage2 is a rotated, re-pasted fastener, not a missing one.** The top-right washer and bolt were cut out, rotated by about 80° and pasted back. PS1 correctly says PRESENT (the part is there), and PS2 flags its orientation (+84°). This is the case PS2 exists for. It is marked REVIEW rather than FAIL because the two segmenters agree only at IoU 0.74.
+* **TestImage3 is a scribble over bolt #25.** The bolt head is ABSENT, while the washer under it is still PRESENT.
+* **#27: the real assembly differs from the CAD.** The CAD has a bolt head sticking out of the left side near the top; in the photo there is only carpet there, and a side bolt sticks out about 700 px lower on the same edge. The side bolt is fitted in a different hole than the CAD says, so #27 is flagged ABSENT even on the untouched photo. This is a genuine CAD-vs-assembly difference that the system detected, not a tuning artefact.
+* **TestImage1**: the top-right washer #10 and bolt #24 are painted out; both ABSENT.
+* **Test case 2**: the top two M8 bolts are empty holes. They are dark circles of the same size as bolt heads, but have no relief and do not look like the CAD bolt, so they are not mistaken for parts.
+* **#16 is a known PS2 false alarm.** The nut seen through the box FAILs PS2 on every test case 1 photo, including the untouched one, because its outline picks up its shadow: height ratio 1.26 against a 1.25 limit. It is disclosed here rather than hidden by loosening the tolerance again.
+
+PS2 results (pass / review / fail): TC1_BG_00 7 / 4 / 1 · TestImage1 6 / 3 / 1 · TestImage2 7 / 4 / 1 · TestImage3 5 / 5 / 1 · TC2 2 / 2 / 0. The one TC1 FAIL in each photo is #16.
+
+![PS2 on TestImage2: the rotated fastener (#10) is flagged for orientation](assets/tc1_testimage2_ps2_panel.jpg)
 
 ## Approach
 
@@ -53,7 +56,9 @@ The mask is already aligned with the photo (checked by drawing its outlines on t
 
 The mm values assume the box face is 160 mm wide (test case 1) and 200 mm wide (test case 2). These are estimates from the standard M10 (17 mm) and M8 (13 mm) hex heads. Set the real dimension in `configs/default.yaml`.
 
-**PS2 production architecture.** ![architecture](docs/architecture.png)
+**PS2 architecture** (built parts and the production design):
+
+![PS2 architecture](docs/architecture.png)
 
 ## How far can it be trusted?
 
@@ -68,19 +73,35 @@ The thresholds were set on these 5 photos, so the table above proves little on i
 
 The 3 deep-mode misses are flat coin-like discs covering a whole washer: their bright rim passes the relief and DINOv2 cues.
 
-## Run it
+## How to run
 
 ```bash
-python -m venv .venv && .venv/Scripts/activate      # Windows; source .venv/bin/activate elsewhere
-pip install -r requirements.txt                     # CPU torch is fine
-# put the unzipped sample folder at data/AI_sample_CAD/ (with TestCase2/ inside)
-python run.py                 # all 5 photos -> outputs/  (~10 min on CPU; first run downloads ~210 MB of weights)
-python run.py --no-deep       # classical only, ~10 s per photo -> outputs/no_deep/
-python run.py --only TC2_BG_00
-streamlit run app.py          # pick a bundled sample or upload your own 4 files
-python scripts/stress_test.py # robustness check (~30 min with the deep models)
+git clone https://github.com/shrishshh/Vizexperts-assignement.git
+cd Vizexperts-assignement
+python -m venv .venv
+.venv\Scriptsctivate            # Windows;  source .venv/bin/activate on Linux/macOS
+pip install -r requirements.txt    # Python 3.10+; CPU torch is fine
+```
+
+The sample data is not in the repo (~150 MB). Unzip the assignment's `AI_sample_CAD` folder into `data/`, so that it looks like this:
+
+```
+data/AI_sample_CAD/
+    0000.json  BG_00.png  BG_00_TestImage.png  BG_00_TestImage2.png  BG_00_TestImage3.png
+    FG_00.png  Mask_00_00.bmp
+    TestCase2/  0000.json  BG_00.png  FG_00.png  Mask_00_00.bmp
+```
+
+Then:
+
+```bash
+python run.py                    # all 5 photos -> outputs/  (~10 min on CPU; first run downloads ~210 MB of model weights)
+python run.py --no-deep          # classical only, ~10 s per photo -> outputs/no_deep/
+python run.py --only TC2_BG_00   # one photo
+streamlit run app.py             # interactive: bundled samples or upload your own 4 files
+pytest -q                        # 10 tests (need the data for the end-to-end ones)
+python scripts/stress_test.py    # robustness check (~30 min with the deep models)
 python scripts/make_submission.py
-pytest -q
 ```
 
 To add a new product, list its files under `cases:` in `configs/default.yaml`. The JSON key does not need to match the mask file name; the single list inside is used.
@@ -105,5 +126,5 @@ To add a new product, list its files under `cases:` in `configs/default.yaml`. T
 ```
 src/cadcheck/   data.py (loading, visibility) · register.py · presence.py (PS1) · deep.py (DINOv2)
                 geometry.py (PS2) · viz.py · pipeline.py
-run.py · app.py · configs/default.yaml · scripts/ (stress test, PDF) · docs/ (architecture) · tests/
+run.py · app.py · configs/default.yaml · scripts/ (stress test, PDF) · docs/ (architecture) · assets/ (README images) · tests/
 ```

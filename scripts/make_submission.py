@@ -19,7 +19,7 @@ from cadcheck.viz import short_name  # noqa: E402
 
 OUT, SUB = ROOT / "outputs", ROOT / "submission"
 PDF = SUB / "VizExperts_AI_Assignment_23BCE0106.pdf"
-GITHUB = "https://github.com/&lt;your-username&gt;/&lt;repo&gt;"  # placeholder: replace before submitting
+GITHUB = "https://github.com/shrishshh/Vizexperts-assignement"
 IMAGES = ["TC1_BG_00", "TC1_TestImage1", "TC1_TestImage2", "TC1_TestImage3", "TC2_BG_00"]
 LIMIT = 1024 * 1024
 
@@ -62,7 +62,7 @@ def build(px: int, q: int) -> bytes:
     # ---------------- page 1
     story += [Paragraph("Is every CAD part in the photo, and in the right place?", H1),
               Paragraph("VizExperts AI Developer Intern assignment: PS1 (presence) and PS2 (position / size)", B),
-              Paragraph(f"<b>Shrish Singh Sourya</b> &nbsp;·&nbsp; 23BCE0106 &nbsp;·&nbsp; Code: <font color='#1F5FAD'>{GITHUB}</font>", B),
+              Paragraph(f"<b>Shrish Singh Sourya</b> &nbsp;·&nbsp; 23BCE0106 &nbsp;·&nbsp; Code: <link href='{GITHUB}' color='#1F5FAD'><u>{GITHUB}</u></link>", B),
               Spacer(1, 3), Paragraph("Approach", H2)]
     for line in (
         "The stencil mask is already aligned with the photo (refined by a small translation-only ECC fit), so this is <b>verification, not detection</b>: for each part we know where to look and only decide if it is there.",
